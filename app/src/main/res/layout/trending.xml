@@ -9,35 +9,30 @@
     <RelativeLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-
         >
         <com.google.android.material.appbar.AppBarLayout
+            android:id="@+id/idAppBar"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
+            android:layout_height="wrap_content"
+            />
 
         <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/NavBar"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             app:title="GossipFlows"
+            app:menu="@menu/topnav"
+            android:background="#FDE7F1"
             />
 
-    </RelativeLayout>
-
-        <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text=""
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+   </RelativeLayout>
 
     <com.google.android.material.bottomnavigation.BottomNavigationView
         android:id="@+id/idBottomnav"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_gravity="bottom"
-
+        app:menu="@menu/menunav"
         />
 
 

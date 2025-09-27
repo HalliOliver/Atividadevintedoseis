@@ -1,7 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
-<menu xmlns:android="http://schemas.android.com/apk/res/android">
-<item
-    android:id="@+id/MenuApp"
-
-    />
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/mCommunities"
+        android:icon="@drawable/baseline_home"
+        android:title="Trending"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/mChats"
+        android:icon="@drawable/baseline_chat"
+        android:title="Chatrooms"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/mUpdates"
+        android:icon="@drawable/baseline_chat_bubble_outline"
+        android:title="Fandoms"
+        app:showAsAction="ifRoom" />
 </menu>
